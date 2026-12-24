@@ -51,9 +51,9 @@ WhatsApp chat callout, numbered steps).
 
 ## Deploy
 
-Cloudflare Pages project `belli` (belli-7xq.pages.dev) builds every push: `main` goes live on
-https://belli.id, other branches get a preview URL. `www.belli.id` redirects to `belli.id` (zone
-redirect rule). Pages installs with npm 10, so after changing dependencies refresh the lock file
+Cloudflare Workers Builds builds every push to the Worker `belli` (`wrangler.jsonc`, static files only):
+`main` goes live on https://belli.id, other branches get a preview URL. `www.belli.id` redirects to
+`belli.id` (zone redirect rule). Workers Builds installs with npm 10, so after changing dependencies refresh the lock file
 with `npx npm@10 install --package-lock-only`, or the build fails on `npm ci`.
 
 ## Still open
