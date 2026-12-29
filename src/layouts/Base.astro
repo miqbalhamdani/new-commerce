@@ -7,22 +7,22 @@ type Props = {
   title?: string;
   description?: string;
   noindex?: boolean; // 404
-  image?: { src: string; alt: string }; // share image, defaults to /og-v2.jpg (1200×630)
+  image?: { src: string; alt: string }; // share image, defaults to /og-v3.jpg (1200×630)
   published?: Date; // marks the page as an article
   schema?: object[]; // JSON-LD
 };
 
 const {
-  title = 'Belli: website brand sendiri, ubah lewat chat dengan Asisten AI',
-  description = 'Website katalog untuk brand-mu. Ubah harga dan desain lewat chat dengan Asisten AI. Pembeli pesan lewat WhatsApp, tanpa potongan penjualan.',
+  title = 'Belli: website brand sendiri, harga dan desain kamu atur sendiri',
+  description = 'Website katalog untuk brand-mu. Ubah harga, produk, dan desain sendiri dari dashboard, tanpa developer. Pembeli pesan lewat WhatsApp, tanpa potongan penjualan.',
   noindex,
   image,
   published,
   schema = [],
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const og = new URL(image?.src ?? '/og-v2.jpg', Astro.site);
-const ogAlt = image?.alt ?? 'Belli: website brand sendiri, harga dan desain lewat chat dengan Asisten AI. Tanpa potongan penjualan.';
+const og = new URL(image?.src ?? '/og-v3.jpg', Astro.site);
+const ogAlt = image?.alt ?? 'Belli: website brand sendiri, harga dan desain kamu atur sendiri. Tanpa potongan penjualan.';
 const { gaId } = config;
 ---
 
